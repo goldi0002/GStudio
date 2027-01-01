@@ -571,6 +571,13 @@ export const WelcomeScreen: React.FC = () => {
               </div>
             </section>
           )}
+
+          <footer className="text-[11px] text-[var(--lp-text-secondary)]">
+            Also by the maker of GStudio:{' '}
+            <a href="https://getovi.link/" target="_blank" rel="noopener" className="underline hover:text-[#0A84FF]">
+              Ovi, a free URL shortener
+            </a>
+          </footer>
         </div>
       </main>
     </div>
